@@ -7,7 +7,8 @@
   <h3>Software Developer · Computer Science Student</h3>
 </p>
 
-I'm a software builder who enjoys creating practical apps from the ground up and figuring out how everything connects under the hood. Always learning, experimenting with new ideas, and looking for the next interesting problem to solve.<br>
+I'm a software builder who enjoys creating practical apps from the ground up and figuring out how everything connects under the hood. Always learning, experimenting with new ideas, and looking for the next interesting problem to solve.
+<br><br>
 
 ## 👩‍💻 About Me
 
@@ -27,6 +28,7 @@ I'm a software builder who enjoys creating practical apps from the ground up and
 - **CI/CD & Scalable Infrastructure:** Deepen my knowledge of automated deployment pipelines, container orchestration, and cloud architecture for production environments.
 - **Open Source & Collaboration:** Contribute to meaningful open-source projects and learn from real-world production codebases.
 - **Professional Growth:** Apply my knownledge in a software engineering role where I can solve challenging problems and grow within a team.
+<br>
 
 ## 🛠️ Technology Stack
 
@@ -65,6 +67,7 @@ I'm a software builder who enjoys creating practical apps from the ground up and
   <img width="12" />
   <img src="https://img.shields.io/badge/Arduino-00979D?logo=arduino&logoColor=white&style=for-the-badge" height="30" alt="arduino logo"  />
 </div>
+<br>
 
 ## 🚀 My Projects
 
