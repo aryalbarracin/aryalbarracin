@@ -3,7 +3,7 @@
 </div>
 
 <p>
-  <font size="6"><strong>Hi, I'm Ary Albarracin 👋</strong></font>
+  <h1>Hi, I'm Ary Albarracin 👋</h1>
   <h3>Software Developer · Computer Science Student</h3>
 </p>
 
