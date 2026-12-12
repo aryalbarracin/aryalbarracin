@@ -7,9 +7,7 @@
   <h3>Software Developer · Computer Science Student</h3>
 </p>
 
----
-
-I'm a software builder who enjoys creating practical apps from the ground up and figuring out how everything connects under the hood. Always learning, experimenting with new ideas, and looking for the next interesting problem to solve.
+I'm a software builder who enjoys creating practical apps from the ground up and figuring out how everything connects under the hood. Always learning, experimenting with new ideas, and looking for the next interesting problem to solve.<br>
 
 ## 👩‍💻 About Me
 
