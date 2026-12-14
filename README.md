@@ -1,5 +1,5 @@
 <div data-importer="border" align="center">
-  <img width= "100%" src="https://capsule-render.vercel.app/api?type=waving&width=1200&height=140&section=header&reversal=false&text=My%20Portfolio&fontSize=30&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&stroke=none&desc=&descSize=18&descAlign=50&descAlignY=65&textBg=false&color=gradient"  />
+  <img width= "100%" src="https://capsule-render.vercel.app/api?type=waving&width=1200&height=140&section=header&reversal=false&text=My%20Portfolio&fontSize=30&fontColor=FFFFFF&fontAlign=50&fontAlignY=40&stroke=none&desc=&descSize=18&descAlign=50&descAlignY=65&textBg=false&color=0:003f88,100:3c096c"  />
 </div>
 
 <p>
