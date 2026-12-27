@@ -71,16 +71,16 @@ I'm a software builder who enjoys creating practical apps from the ground up and
 
 ## 🚀 My Projects
 
-### 🌐 Project 1
-**`Project Type`** · [Live Demo](#) · [Source Code](https://github.com/aryalbarracin)
+### 🌐 Agendia
+**`Web App`** · [Source Code](https://github.com/agendia-sistema-de-turnos)
 
-Brief description of what the project does and the problem it solves. Key technical highlights such as architecture, database design, or testing approach.
+Web application that manages appointmet booking for barbershop and beauty salon services. Allowing you, as a client, to book an appointment online and, as a salon owner, to receive and manage bookings, as well as, your staff and services.
 
-**Tech Stack:** `Tech 1` · `Tech 2` · `Tech 3` · `Tech 4`
+**Tech Stack:** `React.js` · `TypeScript` · `Node.js` · `Express` · `PostgreSQL` · `Docker`
 
 ---
 
-### 🔌 Project 2
+<!-- ### 🔌 Project 2
 **`Project Type`** · [Live Demo](#) · [Source Code](https://github.com/aryalbarracin)
 
 Brief description of what the project does and the problem it solves. Key technical highlights such as architecture, database design, or testing approach.
@@ -96,6 +96,6 @@ Brief description of what the project does and the problem it solves. Key techni
 
 **Tech Stack:** `Tech 1` · `Tech 2` · `Tech 3` · `Tech 4`
 
----
+--- -->
 
 📂 Explore more projects in my [repositories](https://github.com/aryalbarracin?tab=repositories).
