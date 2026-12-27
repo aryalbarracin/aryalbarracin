@@ -72,7 +72,7 @@ I'm a software builder who enjoys creating practical apps from the ground up and
 ## 🚀 My Projects
 
 ### 🌐 Agendia
-**`Web App`** · [Source Code](https://github.com/agendia-sistema-de-turnos)
+**`Web App`** · [Source Code](https://github.com/aryalbarracin/agendia-sistema-de-turnos.git)
 
 Web application that manages appointmet booking for barbershop and beauty salon services. Allowing you, as a client, to book an appointment online and, as a salon owner, to receive and manage bookings, as well as, your staff and services.
 
